@@ -29,4 +29,6 @@ LLMs · AI Agents · Prompt Engineering · AI Evaluation · Roadmapping · Backl
 
 ![GitHub, Notion, VS Code](https://skillicons.dev/icons?i=github,notion,vscode)
 
-ChatGPT · Antigravity · Google Docs & Sheets · Jira and Notion (basic)
+**AI & Development:** ChatGPT · Google Antigravity (AGY) · Cursor · OpenAI Codex
+
+**Productivity & Documentation:** Google Docs · Google Sheets · Notion (basic)
